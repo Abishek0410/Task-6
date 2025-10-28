@@ -1,7 +1,4 @@
-Perfect, Abishek 👍
-Here’s your *clean, short, and professional README.md-style version* for your *Flask Portfolio Website project* — just like your Task 5 format 👇
 
----
 
 ## Flask Portfolio Website
 
