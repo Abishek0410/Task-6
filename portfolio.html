@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abishek | Full-Stack Developer Portfolio</title>
+
+  <!-- Meta -->
+  <meta name="description" content="Abishek - Full-Stack Developer pursuing BTech at SASTRA University. Skilled in responsive web design and machine learning projects." />
+  <meta name="author" content="Abishek" />
+
+  <!-- Icons & Styles -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='portfolio.css') }}">
+  
+
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Abishek | Full-Stack Developer Portfolio" />
+  <meta property="og:description" content="Full-Stack Developer passionate about creating elegant, responsive web applications and exploring AI/ML technologies." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-content">
+        <!-- Logo -->
+        <div class="logo">
+          <h1>
+            <span class="logo-accent">A</span><span class="logo-text">bishek's</span><br />
+            Portfolio
+          </h1>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="nav">
+          <button class="nav-link active" data-section="home">
+            <i class="fa fa-home" aria-hidden="true"></i>
+            <span>Home</span>
+          </button>
+          <button class="nav-link" data-section="about">
+            <i class="fa fa-user" aria-hidden="true"></i>
+            <span>About</span>
+          </button>
+          <button class="nav-link" data-section="projects">
+            <i class="fa fa-briefcase" aria-hidden="true"></i>
+            <span>Projects</span>
+          </button>
+          <button class="nav-link" data-section="certifications">
+            <i class="fa fa-certificate" aria-hidden="true"></i>
+            <span>Certifications</span>
+        </button>
+
+          <button class="nav-link" data-section="contact">
+            <i class="fa fa-envelope" aria-hidden="true"></i>
+            <span>Contact</span>
+          </button>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Home Section -->
+      <section id="home" class="section active">
+        <div class="home-container">
+          <div class="home-text">
+            <div class="home-content">
+              <h1 class="home-title">
+                Hello, I'm <span class="name-gradient">Abishek</span>
+              </h1>
+              <h3 class="home-subtitle">Full-Stack Developer</h3>
+              <p class="home-description">
+                Pursuing a Bachelor's degree in Computer Science at SASTRA University. Skilled in responsive website design and development.
+              </p>
+            </div>
+
+            <!-- Resume link (no nested button) -->
+            <a href="{{ url_for('download_resume') }}" class="btn-primary">
+              <i class="fa fa-download" aria-hidden="true"></i>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="home-image">
+            <div class="image-wrapper">
+              <div class="image-glow"></div>
+              <!-- Optional profile image -->
+              <!-- <img src="your-image.jpg" alt="Portrait of Abishek" class="profile-image" /> -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section">
+        <div class="section-container">
+          <h2 class="section-title">
+            <span class="title-gradient">About Me</span>
+          </h2>
+
+          <div class="about-grid">
+            <div class="about-card">
+              <h3 class="card-title">Education</h3>
+              <p class="card-text">
+                Achieved an overall <strong>82%</strong> in my schooling, establishing a solid academic base that fuels my passion for web development and emerging technologies.
+              </p>
+            </div>
+
+            <div class="about-card">
+              <h3 class="card-title">Passion</h3>
+              <p class="card-text">
+                Enthusiastic web developer with a keen interest in crafting responsive, user-centric web applications and exploring innovations in AI and ML.
+              </p>
+            </div>
+
+            <div class="about-card">
+              <h3 class="card-title">Skills</h3>
+              <p class="card-text">
+                <strong>Languages:</strong> HTML, CSS, JavaScript, Python<br />
+                <strong>Frameworks:</strong> React, Tailwind CSS, TensorFlow<br />
+                <strong>Tools:</strong> Git, GitHub, VS Code, Figma
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section">
+        <div class="section-container">
+          <h2 class="section-title">
+            <span class="title-gradient">Projects</span>
+          </h2>
+
+          <div class="projects-grid">
+            <div class="project-card">
+              <h3 class="project-title">CHOLA ART</h3>
+              <p class="project-description">A sculpture showcase website.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <button class="btn-outline"
+                onclick="window.open('https://bookskys.neocities.org/chola/chola1', '_blank', 'noopener,noreferrer')">
+                <i class="fa fa-external-link" aria-hidden="true"></i>
+                View Project
+              </button>
+            </div>
+
+            <div class="project-card">
+              <h3 class="project-title">Machine Learning Project</h3>
+              <p class="project-description">Currently building an ML model for predictive analytics.</p>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">TensorFlow</span>
+                <span class="tech-tag">Data Science</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <h3 class="project-title">Portfolio Website</h3>
+              <p class="project-description">A responsive personal portfolio with a modern design.</p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Tailwind CSS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+        <!-- Certifications Section -->
+<!-- Certifications Section -->
+<section id="certifications" class="section">
+  <div class="section-container">
+    <h2 class="section-title">
+      <span class="title-gradient">Certifications</span>
+    </h2>
+
+    <div class="certifications-grid">
+      <!-- Full-Stack Development -->
+      <div class="cert-card">
+        <i class="fa-solid fa-code cert-icon"></i>
+        <h3 class="cert-title">Full-Stack Development</h3>
+        <p class="cert-issuer">Issued by NoviTech R&D Pvt Ltd - 2025</p>
+        <a href="certificate-link.pdf" target="_blank" class="btn-outline">
+          <i class="fa fa-external-link" aria-hidden="true"></i> View Certificate
+        </a>
+      </div>
+
+      <!-- Cyber Job Simulation -->
+      <div class="cert-card">
+        <i class="fa-solid fa-shield-halved cert-icon"></i>
+        <h3 class="cert-title">Cyber Job Simulation</h3>
+        <p class="cert-issuer">Issued by Deloitte. - 2025</p>
+        <a href="certificate-link.pdf" target="_blank" class="btn-outline">
+          <i class="fa fa-external-link" aria-hidden="true"></i> View Certificate
+        </a>
+      </div>
+
+      <!-- Data Analytics -->
+      <div class="cert-card">
+        <i class="fa-solid fa-chart-line cert-icon"></i>
+        <h3 class="cert-title">Data Analytics</h3>
+        <p class="cert-issuer">Issued by NoviTech R&D Pvt Ltd - 2025</p>
+        <a href="certificate-link.pdf" target="_blank" class="btn-outline">
+          <i class="fa fa-external-link" aria-hidden="true"></i> View Certificate
+        </a>
+      </div>
+
+      <!-- Cyber Security -->
+      <div class="cert-card">
+        <i class="fa-solid fa-lock cert-icon"></i>
+        <h3 class="cert-title">Cyber Security</h3>
+        <p class="cert-issuer">Issued by NoviTech R&D Pvt Ltd - 2025</p>
+        <a href="certificate-link.pdf" target="_blank" class="btn-outline">
+          <i class="fa fa-external-link" aria-hidden="true"></i> View Certificate
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="section-container">
+          <h2 class="section-title">
+            <span class="title-gradient">Contact Me</span>
+          </h2>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fa fa-envelope" aria-hidden="true"></i>
+              </div>
+              <h3 class="contact-title">Email</h3>
+              <a href="mailto:abisheknnask@gmail.com" class="contact-link">
+                abisheknnask@gmail.com
+              </a>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+              </div>
+              <h3 class="contact-title">Phone</h3>
+              <a href="tel:+917845913352" class="contact-link">
+                +91 7845913352
+              </a>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fab fa-linkedin" aria-hidden="true"></i>
+              </div>
+              <h3 class="contact-title">LinkedIn</h3>
+              <a href="https://www.linkedin.com/in/abishek-n-n-8191a32b8/"
+                 class="contact-link" target="_blank" rel="noopener noreferrer">
+                Abishek N N
+              </a>
+            </div>
+
+            <!-- Instagram -->
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fab fa-instagram" aria-hidden="true"></i>
+              </div>
+              <h3 class="contact-title">Instagram</h3>
+              <a href="https://www.instagram.com/abishek._.0410/"
+                 class="contact-link" target="_blank" rel="noopener noreferrer">
+                @abishek._.0410
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='portfolio.js') }}"></script>
+</body>
+</html>
